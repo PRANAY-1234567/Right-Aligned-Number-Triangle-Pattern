@@ -1,6 +1,6 @@
 # 📘 Right-Aligned Number Triangle Pattern (Python)
 
-# Number Pyramid Pattern in Python
+## Number Pyramid Pattern in Python
 
 A simple Python program that prints a right-aligned number pyramid pattern using nested `for` loops.
 
