@@ -1,98 +1,75 @@
 📘 Right-Aligned Number Triangle Pattern (Python)
 
-📌 Overview
+# Number Pyramid Pattern in Python
 
-This Python program prints a right-aligned number triangle pattern using nested loops.
-Each row displays numbers starting from 1 up to the current row number, while leading spaces keep the triangle right aligned.
+A simple Python program that prints a right-aligned number pyramid pattern using nested `for` loops.
 
-This example helps beginners understand nested loops, pattern logic, and string formatting.
+## Output
 
-⚙️ Source Code
+```text
+    1
+   1 2
+  1 2 3
+ 1 2 3 4
+1 2 3 4 5
+```
 
-rows = 5 
-for i in range(1, rows + 1):
-    print(" " * (rows - i), end=" ")
-    for j in range(1, i + 1):
-        print(j, end=" ")
-    print()
-    
-🧠 How It Works
-1️⃣ Define Number of Rows
+## Code
+
+```python
 rows = 5
 
-This determines the height of the triangle.
-
-2️⃣ Outer Loop – Controls Rows
 for i in range(1, rows + 1):
+    print(" " * (rows - i), end=" ")
 
-Runs from 1 to rows
-
-Each iteration prints a new row
-
-3️⃣ Print Leading Spaces
-print(" " * (rows - i), end=" ")
-
-Adds spaces before numbers
-
-Ensures the triangle appears right aligned
-
-4️⃣ Inner Loop – Prints Numbers
-for j in range(1, i + 1):
-    print(j, end=" ")
-
-Prints numbers starting from 1
-
-Ends at the current row number i
-
-5️⃣ Move to Next Line
-print()
-
-After each row, this moves the cursor to the next line.
-
-▶️ Sample Output
-     1
-    1 2
-   1 2 3
-  1 2 3 4
- 1 2 3 4 5
-🔑 Key Concepts Demonstrated
-
-Nested loops
-
-Pattern printing logic
-
-String multiplication
-
-Alignment using spaces
-
-Loop-based number generation
-
-⏱️ Time Complexity
-
-O(n²)
-The inner loop runs up to n times for each row.
-
-🚀 Possible Enhancements
-Reverse Number Triangle
-for i in range(rows, 0, -1):
     for j in range(1, i + 1):
         print(j, end=" ")
+
     print()
-Floyd’s Triangle
-num = 1
-for i in range(1, rows + 1):
-    for j in range(i):
-        print(num, end=" ")
-        num += 1
-    print()
-📚 Learning Outcomes
+```
 
-After understanding this program, you will learn:
+## Concepts Used
 
-How to design number patterns
+- **Variables:** Stores the number of rows.
+- **For Loop:** Repeats the printing process for each row.
+- **Nested For Loop:** Prints numbers within each row.
+- **Range():** Controls the number of iterations.
+- **String Multiplication:** Adds spaces to align the pyramid.
+- **Print():** Displays numbers and moves to the next line.
 
-How nested loops control rows and columns
+## How It Works
 
-How spacing helps create aligned shapes in console output
+1. `rows = 5` defines the total number of rows.
+2. The outer loop controls the number of rows.
+3. `" " * (rows - i)` prints spaces to align the numbers.
+4. The inner loop prints numbers from 1 up to the current row number.
+5. The final `print()` moves the output to the next line.
 
-<img width="622" height="772" alt="image" src="https://github.com/user-attachments/assets/e20a71e1-aa37-4834-b764-f6694ca46887" />
+## How to Run
+
+1. Install Python on your system.
+2. Save the code in a file named `number_pyramid.py`.
+3. Open the terminal in the project directory.
+4. Run the following command:
+
+```bash
+python number_pyramid.py
+```
+
+## Customization
+
+You can change the number of rows by modifying the `rows` variable.
+
+For example:
+
+```python
+rows = 7
+```
+
+This will print a pyramid with 7 rows instead of 5.
+
+## Author
+
+**Pranay Jadhao**
+
+GitHub: [PRANAY-1234567](https://github.com/PRANAY-1234567)
