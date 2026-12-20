@@ -1,4 +1,4 @@
-📘 Right-Aligned Number Triangle Pattern (Python)
+# 📘 Right-Aligned Number Triangle Pattern (Python)
 
 # Number Pyramid Pattern in Python
 
